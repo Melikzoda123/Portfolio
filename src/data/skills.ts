@@ -1,0 +1,36 @@
+import {
+  SiReact,
+  SiTypescript,
+  SiJavascript,
+  SiHtml5,
+  // SiCss3,
+  SiTailwindcss,
+  SiAntdesign,
+  SiReactrouter,
+  SiReactquery,
+  SiAxios,
+  SiGit,
+  SiGithub,
+  SiFigma,
+  SiVite,
+} from 'react-icons/si';
+import { FaServer, FaCode } from 'react-icons/fa';
+
+export const skills = [
+  { name: 'React', icon: SiReact, color: '#61DAFB' },
+  { name: 'TypeScript', icon: SiTypescript, color: '#3178C6' },
+  { name: 'JavaScript', icon: SiJavascript, color: '#F7DF1E' },
+  { name: 'HTML5', icon: SiHtml5, color: '#E34F26' },
+  // { name: 'CSS3', icon: SiCss3, color: '#1572B6' },
+  { name: 'Tailwind CSS', icon: SiTailwindcss, color: '#06B6D4' },
+  { name: 'Ant Design', icon: SiAntdesign, color: '#0170FE' },
+  { name: 'React Router', icon: SiReactrouter, color: '#CA4245' },
+  { name: 'React Query', icon: SiReactquery, color: '#FF4154' },
+  { name: 'Axios', icon: SiAxios, color: '#5A29E4' },
+  { name: 'Git', icon: SiGit, color: '#F05032' },
+  { name: 'GitHub', icon: SiGithub, color: '#FFFFFF' },
+  { name: 'Figma', icon: SiFigma, color: '#F24E1E' },
+  { name: 'Vite', icon: SiVite, color: '#646CFF' },
+  { name: 'REST API', icon: FaServer, color: '#38BDF8' },
+  { name: 'Clean Code', icon: FaCode, color: '#2563EB' },
+];

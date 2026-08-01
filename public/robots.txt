@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://orzu-melikzoda.vercel.app/sitemap.xml
